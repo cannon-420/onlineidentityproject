@@ -1,7 +1,29 @@
 html, body {
   margin: 0;
   padding: 0;
+	background: #000000;
 }
 canvas {
   display: block;
+	position:fixed;
+	z-index: 1;
+}
+#overlap{
+	position: absolute;
+	top:0%;
+	left:0%;
+	z-index: 0;
+}
+#p5-wrapper{
+	position: absolute;
+	align-content: center;
+	margin-left: 735px;
+	margin-top: 230px;
+}
+#fine{
+	position: absolute;
+	align-content: center;
+	margin-left: 735px;
+	margin-top: 250px;
+
 }
